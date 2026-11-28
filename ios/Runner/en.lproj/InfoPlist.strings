@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Chess";
+"CFBundleName" = "Chess";
+"NSLocalNetworkUsageDescription" = "Local network access is needed to discover and play 2-player Chess with nearby devices on the same Wi-Fi or personal hotspot.";

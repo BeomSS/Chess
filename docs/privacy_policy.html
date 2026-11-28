@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Privacy Policy | 체스 개인정보 처리방침</title>
+  <style>
+    :root {
+      --bg: #F3F1EC;
+      --card: #FCFBF8;
+      --ink: #1A2330;
+      --muted: #5A6678;
+      --accent: #3A526B;
+      --border: rgba(58, 82, 107, 0.16);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111720;
+        --card: #19222E;
+        --ink: #F2EFE8;
+        --muted: #9AA8BA;
+        --accent: #7D9DBB;
+        --border: rgba(125, 157, 187, 0.22);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      padding: 28px 18px 56px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #283647, #151E2A);
+      color: #F6F3EC;
+      border-radius: 20px;
+      padding: 28px 24px;
+      border: 1px solid rgba(216, 175, 96, 0.35);
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    header h1 { font-size: 24px; font-weight: 800; }
+    header p { font-size: 13.5px; color: #C5D0DE; margin-top: 4px; }
+    .lang-toggle { display: flex; gap: 8px; }
+    .lang-btn {
+      background: rgba(255,255,255,0.1);
+      color: #F6F3EC;
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 10px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #D8AF60;
+      color: #141C26;
+      border-color: #D8AF60;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 16.5px; font-weight: 800; margin-bottom: 8px; }
+    p, li { font-size: 14px; color: var(--muted); }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 700; }
+    a:hover { text-decoration: underline; }
+    .meta { margin-top: 24px; text-align: center; font-size: 13px; color: var(--muted); }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="hdr-title">개인정보 처리방침</h1>
+        <p id="hdr-sub">체스 / Chess (com.beom.chess) · 시행일: 2026-11-28</p>
+      </div>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- Korean -->
+    <div data-lang="ko" class="visible">
+      <section>
+        <h2>1. 수집하는 개인정보 항목</h2>
+        <p><strong>'체스(Chess)' 앱은 어떠한 개인정보도 수집, 저장, 외부 전송하지 않습니다.</strong></p>
+        <ul>
+          <li>회원가입, 로그인, 계정 연동이 필요하지 않습니다.</li>
+          <li>광고 SDK, 외부 분석(Analytics) SDK, 사용자 추적(Tracking) 기술을 사용하지 않습니다.</li>
+          <li>모든 AI 대국, 로컬 2인 대국, 설정, 전적 기록, 진행 중인 기보는 오직 사용자의 기기 내부(로컬 저장소)에만 저장되며 앱 삭제 시 함께 제거됩니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. 기기 권한 사용 안내</h2>
+        <ul>
+          <li><strong>로컬 네트워크 (iOS: NSLocalNetworkUsageDescription / Bonjour _chess._tcp)</strong>: 같은 Wi-Fi 또는 개인용 핫스팟에 연결된 주변 기기를 자동으로 탐색하고, 외부 서버 없이 직접 2인 체스 대전을 진행하는 용도로만 사용됩니다.</li>
+          <li><strong>Wi-Fi / 네트워크 상태 (Android: ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE, INTERNET)</strong>: 동일 목적의 근거리 LAN 2인 대전(mDNS 탐색 및 로컬 WebSocket 통신)에만 사용되며 외부 인터넷 서버로 데이터를 전송하지 않습니다.</li>
+          <li>근거리 대국 시 사용자가 입력하는 닉네임은 대국 중인 상대방 기기에만 일시적으로 표시되며, 외부 서버에 기록되거나 보관되지 않습니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. 제3자 제공 및 아동 보호</h2>
+        <p>당사는 개인정보를 수집하지 않으므로 제3자에게 제공하거나 위탁하는 정보가 없습니다. 본 앱은 만 14세 미만 아동을 포함한 모든 연령층이 개인정보 노출 우려 없이 안전하게 이용할 수 있습니다.</p>
+      </section>
+
+      <section>
+        <h2>4. 문의처</h2>
+        <p>개인정보 보호와 관련한 문의는 아래로 연락해 주세요.<br />
+        이메일: <a href="mailto:support@beomchess.app">support@beomchess.app</a><br />
+        고객 지원 페이지: <a href="/support.html">support.html 보기</a></p>
+      </section>
+    </div>
+
+    <!-- English -->
+    <div data-lang="en">
+      <section>
+        <h2>1. Information We Collect</h2>
+        <p><strong>Chess does not collect, store, or transmit any personal data.</strong></p>
+        <ul>
+          <li>No registration, account, or login is required.</li>
+          <li>No third-party advertising SDKs, analytics SDKs, or cross-app tracking technologies are included.</li>
+          <li>All app preferences, AI match statistics, and saved games are stored strictly locally on your device and are deleted when the app is uninstalled.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Device Permissions Explained</h2>
+        <ul>
+          <li><strong>Local Network (iOS: NSLocalNetworkUsageDescription / Bonjour _chess._tcp)</strong>: Used solely to discover nearby Chess rooms on the same Wi-Fi or Personal Hotspot and connect two devices directly for serverless 2-player matches.</li>
+          <li><strong>Wi-Fi &amp; Multicast State (Android: ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE, INTERNET)</strong>: Used strictly for local LAN discovery (mDNS) and direct peer-to-peer WebSocket communication between the two playing devices. No game data is sent to any external server.</li>
+          <li>Optional nicknames entered for Nearby 2P play are shared directly with your opponent only for the duration of the match and are never sent to external servers.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Third-Party Sharing &amp; Children's Privacy</h2>
+        <p>Because we collect no personal data, no data is ever sold or shared with third parties. Chess is safe for players of all ages, including children under 13.</p>
+      </section>
+
+      <section>
+        <h2>4. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us:<br />
+        Email: <a href="mailto:support@beomchess.app">support@beomchess.app</a><br />
+        Support Page: <a href="/support.html">View support.html</a></p>
+      </section>
+    </div>
+
+    <div class="meta">
+      &copy; 2026 Beom. All rights reserved.
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('hdr-title').textContent =
+        lang === 'ko' ? '개인정보 처리방침' : 'Privacy Policy';
+      document.getElementById('hdr-sub').textContent =
+        lang === 'ko'
+          ? '체스 / Chess (com.beom.chess) · 시행일: 2026-11-28'
+          : 'Chess (com.beom.chess) · Effective Date: 2026-11-28';
+      document.documentElement.lang = lang;
+    }
+    if (!navigator.language || !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
